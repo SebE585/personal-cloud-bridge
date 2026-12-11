@@ -9,6 +9,7 @@ The only account that signs in is the developer's own Google account.
 | Capability | Google permission (scope) | Status |
 |---|---|---|
 | Copy files to the developer's own Google Drive as an off-site backup, **encrypted on the developer's machine before upload** | `https://www.googleapis.com/auth/drive.file` (only files and folders the tool created itself) | In use |
+| Read back the albums the tool itself created in the developer's Google Photos (read-only) | `https://www.googleapis.com/auth/photoslibrary.readonly.appcreateddata` (only content the tool created itself) | Being tested |
 
 No other permission is requested today. Any new capability will be added to this table, together with its permission, **before** it is requested.
 

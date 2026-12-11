@@ -11,8 +11,9 @@ With the user's consent, given on Google's sign-in screen, the tool uses the fol
 | Permission (scope) | Used for | Since |
 |---|---|---|
 | `https://www.googleapis.com/auth/drive.file` | Creating and reading back the encrypted backup files and folders that the tool itself created in the user's Google Drive. It gives no access to any other file in the Drive. | 2026-12-11 |
+| `https://www.googleapis.com/auth/photoslibrary.readonly.appcreateddata` | Read-only: listing the albums and media items that the tool itself created in the user's Google Photos library. It gives no access to the user's other photos, videos or albums. | 2026-12-11 |
 
-The tool does not access e-mail, contacts, calendar, or any other Google data. If a new permission is ever needed, this table is updated before the permission is requested.
+The tool does not access e-mail, contacts, calendar, or any other Google data, and never reads Google Photos content it did not create itself. If a new permission is ever needed, this table is updated before the permission is requested.
 
 ## What is collected, stored and shared
 
